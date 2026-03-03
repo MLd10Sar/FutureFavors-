@@ -12,8 +12,6 @@
     .gradient-bg { background: linear-gradient(135deg, #2563eb 0%, #7c3aed 100%); }
     .card-hover { transition: all 0.3s ease; }
     .card-hover:hover { transform: translateY(-4px); box-shadow: 0 20px 40px -15px rgba(37,99,235,0.25); }
-    .float { animation: float 3s ease-in-out infinite; }
-    @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
     .pulse-dot { animation: pulse 2s infinite; }
     @keyframes pulse { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.2); opacity: 0.7; } }
   </style>
@@ -32,159 +30,189 @@
       </div>
       
       <div class="hidden md:flex items-center gap-8">
+        <a href="#the-problem" class="text-sm text-slate-600 hover:text-blue-600 transition-colors">The Problem</a>
         <a href="#how-it-works" class="text-sm text-slate-600 hover:text-blue-600 transition-colors">How It Works</a>
-        <a href="#marketplace" class="text-sm text-slate-600 hover:text-blue-600 transition-colors">Marketplace</a>
-        <a href="#providers" class="text-sm text-slate-600 hover:text-blue-600 transition-colors">For Providers</a>
-        <a href="#faq" class="text-sm text-slate-600 hover:text-blue-600 transition-colors">FAQ</a>
+        <a href="#for-providers" class="text-sm text-slate-600 hover:text-blue-600 transition-colors">Providers</a>
+        <a href="#for-buyers" class="text-sm text-slate-600 hover:text-blue-600 transition-colors">Buyers</a>
+        <a href="#demo" class="text-sm text-slate-600 hover:text-blue-600 transition-colors">Demo</a>
       </div>
 
-      <button onclick="openApp()" class="bg-blue-600 text-white px-5 py-2 rounded-lg text-sm font-medium hover:bg-blue-700 transition-colors">
+      <button onclick="scrollToDemo()" class="gradient-bg text-white px-5 py-2 rounded-lg text-sm font-medium hover:opacity-90 transition-opacity">
         Try Demo
       </button>
     </div>
   </nav>
 
   <!-- Hero Section -->
-  <section class="relative overflow-hidden py-20 md:py-32">
+  <section class="relative overflow-hidden py-20 md:py-28">
     <div class="absolute inset-0 bg-gradient-to-b from-blue-50/50 to-slate-50"></div>
     <div class="absolute top-20 left-10 w-72 h-72 bg-blue-200/30 rounded-full blur-3xl"></div>
     <div class="absolute bottom-20 right-10 w-96 h-96 bg-purple-200/30 rounded-full blur-3xl"></div>
     
     <div class="max-w-6xl mx-auto px-4 relative">
-      <div class="text-center max-w-3xl mx-auto">
+      <div class="text-center max-w-4xl mx-auto">
         <div class="inline-flex items-center gap-2 bg-blue-100 text-blue-700 px-4 py-1.5 rounded-full text-sm font-medium mb-6">
           <span class="w-2 h-2 bg-blue-600 rounded-full pulse-dot"></span>
-          Virginia's First Pre-Sale Service Voucher Platform
+          Virginia's Premier Service Voucher Marketplace
         </div>
         
         <h1 class="text-4xl md:text-6xl font-bold text-slate-900 mb-6 leading-tight">
-          Turn Your <span class="gradient-text">Future Labor</span> Into <span class="gradient-text">Present Capital</span>
+          Don't Wait to Get <span class="gradient-text">Paid</span>.<br>
+          Get <span class="gradient-text">Cash Now</span> for Your Future Work.
         </h1>
         
-        <p class="text-lg text-slate-600 mb-8 leading-relaxed">
-          FutureFavors VA is a micro-currency platform that allows Virginia service providers 
-          to sell pre-paid service vouchers at a discount for immediate cash, while buyers 
-          gain flexibility through a secondary trading market.
+        <p class="text-xl text-slate-600 mb-8 leading-relaxed max-w-3xl mx-auto">
+          You're good at what you do. But waiting for clients to pay after the work is done? That's the problem. 
+          <strong>FutureFavors lets you sell pre-paid vouchers for your services today</strong> — at a discount — 
+          so you get instant cash while customers save money.
         </p>
         
         <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
-          <button onclick="openApp()" class="gradient-bg text-white px-8 py-3 rounded-xl font-semibold text-lg hover:opacity-90 transition-opacity shadow-lg shadow-blue-500/25">
+          <button onclick="scrollToDemo()" class="gradient-bg text-white px-8 py-4 rounded-xl font-semibold text-lg hover:opacity-90 transition-opacity shadow-lg shadow-blue-500/25">
             Try the Demo
           </button>
-          <a href="#how-it-works" class="text-slate-600 hover:text-slate-900 px-6 py-3 font-medium transition-colors">
-            Learn More →
+          <a href="#the-problem" class="text-slate-600 hover:text-slate-900 px-6 py-3 font-medium transition-colors">
+            Learn How It Works →
           </a>
         </div>
       </div>
+    </div>
+  </section>
 
-      <!-- Stats -->
-      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mt-16 max-w-3xl mx-auto">
-        <div class="text-center">
-          <div class="text-3xl font-bold text-blue-600">5%</div>
-          <div class="text-sm text-slate-500">Issuance Fee</div>
+  <!-- The Problem -->
+  <section id="the-problem" class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">The Problem We Solve</h2>
+        <p class="text-slate-600 max-w-2xl mx-auto text-lg">Service providers face a constant cash flow problem. Here's how it usually goes...</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+        <!-- Problem 1 -->
+        <div class="bg-red-50 rounded-2xl p-8 border border-red-100">
+          <div class="w-14 h-14 bg-red-100 rounded-2xl flex items-center justify-center mb-6">
+            <svg class="w-7 h-7 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-slate-900 mb-3">You Do the Work, Then Wait to Get Paid</h3>
+          <p class="text-slate-600">You clean houses, mow lawns, train clients, or build websites. But after the job is done, you send an invoice and <strong>wait 30, 60, even 90 days</strong> for payment. Meanwhile, bills are due today.</p>
         </div>
-        <div class="text-center">
-          <div class="text-3xl font-bold text-purple-600">2%</div>
-          <div class="text-sm text-slate-500">Trade Fee</div>
+
+        <!-- Problem 2 -->
+        <div class="bg-red-50 rounded-2xl p-8 border border-red-100">
+          <div class="w-14 h-14 bg-red-100 rounded-2xl flex items-center justify-center mb-6">
+            <svg class="w-7 h-7 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-slate-900 mb-3">Cash Flow Gaps Hurt Your Business</h3>
+          <p class="text-slate-600">Every day you wait for payment is a day you can't take new jobs, buy supplies, or pay your own bills. Many great providers <strong>go out of business not because they can't do the work, but because they can't manage cash flow</strong>.</p>
         </div>
-        <div class="text-center">
-          <div class="text-3xl font-bold text-green-600">30%</div>
-          <div class="text-sm text-slate-500">Avg. Discount</div>
-        </div>
-        <div class="text-center">
-          <div class="text-3xl font-bold text-orange-600">365</div>
-          <div class="text-sm text-slate-500">Days Validity</div>
+      </div>
+
+      <div class="mt-12 text-center">
+        <div class="inline-block bg-blue-600 text-white px-8 py-4 rounded-2xl text-lg font-semibold">
+          ⚡ FutureFavors solves this: Get paid TODAY for work you'll do TOMORROW
         </div>
       </div>
     </div>
   </section>
 
   <!-- How It Works -->
-  <section id="how-it-works" class="py-20 bg-white">
+  <section id="how-it-works" class="py-20 bg-slate-50">
     <div class="max-w-6xl mx-auto px-4">
       <div class="text-center mb-16">
         <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">How FutureFavors Works</h2>
-        <p class="text-slate-600 max-w-2xl mx-auto">A simple three-step process that creates liquidity for providers and value for buyers.</p>
+        <p class="text-slate-600 max-w-2xl mx-auto text-lg">Three simple steps to transform your future labor into present cash.</p>
       </div>
 
       <div class="grid md:grid-cols-3 gap-8">
         <!-- Step 1 -->
         <div class="relative">
-          <div class="bg-blue-50 rounded-2xl p-8 h-full">
-            <div class="w-14 h-14 gradient-bg rounded-2xl flex items-center justify-center mb-6">
-              <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+          <div class="bg-white rounded-2xl p-8 h-full border border-slate-200">
+            <div class="absolute -top-4 left-8 w-10 h-10 gradient-bg rounded-full flex items-center justify-center text-white font-bold text-xl">1</div>
+            <div class="w-14 h-14 bg-blue-50 rounded-2xl flex items-center justify-center mb-6 mt-2">
+              <svg class="w-7 h-7 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
               </svg>
             </div>
-            <h3 class="text-xl font-bold text-slate-900 mb-3">1. Provider Creates Voucher</h3>
-            <p class="text-slate-600">A Virginia service provider (cleaner, trainer, developer, etc.) creates a pre-paid voucher for their services at a discount. They receive immediate payment minus a 5% platform fee.</p>
-          </div>
-          <div class="hidden md:block absolute top-1/2 -right-4 transform -translate-y-1/2 z-10">
-            <svg class="w-8 h-8 text-blue-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
-            </svg>
+            <h3 class="text-xl font-bold text-slate-900 mb-3">Create a Service Voucher</h3>
+            <p class="text-slate-600 mb-4">You list your service (house cleaning, personal training, web development, etc.) and set a face value and discount price.</p>
+            <p class="text-sm text-slate-500">Example: "I'll clean your house (normally $300) → Offer for $240"</p>
           </div>
         </div>
 
         <!-- Step 2 -->
         <div class="relative">
-          <div class="bg-purple-50 rounded-2xl p-8 h-full">
-            <div class="w-14 h-14 gradient-bg rounded-2xl flex items-center justify-center mb-6">
-              <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 5v2m0 4v2m0 4v2M5 5a2 2 0 00-2 2v3a2 2 0 110 4v3a2 2 0 002 2h14a2 2 0 002-2v-3a2 2 0 110-4V7a2 2 0 00-2-2H5z"/>
+          <div class="bg-white rounded-2xl p-8 h-full border border-slate-200">
+            <div class="absolute -top-4 left-8 w-10 h-10 gradient-bg rounded-full flex items-center justify-center text-white font-bold text-xl">2</div>
+            <div class="w-14 h-14 bg-purple-50 rounded-2xl flex items-center justify-center mb-6 mt-2">
+              <svg class="w-7 h-7 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1"/>
               </svg>
             </div>
-            <h3 class="text-xl font-bold text-slate-900 mb-3">2. Buyer Purchases Discounted</h3>
-            <p class="text-slate-600">Buyers purchase vouchers at 15-40% below face value. They get a valuable service at a discount, and the voucher can be used immediately or held for later.</p>
-          </div>
-          <div class="hidden md:block absolute top-1/2 -right-4 transform -translate-y-1/2 z-10">
-            <svg class="w-8 h-8 text-purple-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
-            </svg>
+            <h3 class="text-xl font-bold text-slate-900 mb-3">Get Paid Immediately</h3>
+            <p class="text-slate-600 mb-4">A buyer purchases your voucher. <strong>You get paid instantly</strong> — no waiting 30-90 days. We deduct just 5% as our fee.</p>
+            <p class="text-sm text-slate-500">Example: You receive $228 ($240 - 5% = $228) right now</p>
           </div>
         </div>
 
         <!-- Step 3 -->
-        <div class="bg-green-50 rounded-2xl p-8">
-          <div class="w-14 h-14 gradient-bg rounded-2xl flex items-center justify-center mb-6">
-            <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <div class="bg-white rounded-2xl p-8 h-full border border-slate-200">
+          <div class="absolute -top-4 left-8 w-10 h-10 gradient-bg rounded-full flex items-center justify-center text-white font-bold text-xl">3</div>
+          <div class="w-14 h-14 bg-green-50 rounded-2xl flex items-center justify-center mb-6 mt-2">
+            <svg class="w-7 h-7 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
             </svg>
           </div>
-          <h3 class="text-xl font-bold text-slate-900 mb-3">3. Service or Trade</h3>
-          <p class="text-slate-600">Vouchers can be redeemed for services anytime within 365 days. Alternatively, they can be traded on the secondary market (2% fee) for potential profit.</p>
+          <h3 class="text-xl font-bold text-slate-900 mb-3">Do the Work Later</h3>
+          <p class="text-slate-600 mb-4">When the buyer is ready, they redeem the voucher and you provide the service. Vouchers are valid for up to 365 days.</p>
+          <p class="text-sm text-slate-500">You already got paid — now you just deliver what you promised!</p>
         </div>
       </div>
-    </div>
-  </section>
 
-  <!-- Marketplace Preview -->
-  <section id="marketplace" class="py-20 bg-slate-50">
-    <div class="max-w-6xl mx-auto px-4">
-      <div class="text-center mb-12">
-        <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Live Marketplace</h2>
-        <p class="text-slate-600">Browse and purchase vouchers from Virginia service providers</p>
-      </div>
-
-      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6" id="marketplaceGrid">
-        <!-- Vouchers rendered by JS -->
-      </div>
-
-      <div class="text-center mt-8">
-        <button onclick="openApp()" class="gradient-bg text-white px-6 py-3 rounded-xl font-medium hover:opacity-90 transition-opacity">
-          View All Vouchers →
-        </button>
+      <!-- Simple Example -->
+      <div class="mt-16 bg-gradient-to-r from-blue-600 to-purple-600 rounded-3xl p-8 md:p-12 text-white">
+        <div class="text-center mb-8">
+          <h3 class="text-2xl font-bold mb-2">A Real Example</h3>
+          <p class="text-blue-100">Let's say you're a house cleaner in Richmond</p>
+        </div>
+        
+        <div class="grid md:grid-cols-4 gap-6">
+          <div class="text-center p-4">
+            <div class="text-4xl font-bold mb-2">$500</div>
+            <div class="text-blue-100">Your monthly cleaning revenue</div>
+          </div>
+          <div class="text-center p-4">
+            <div class="text-4xl font-bold mb-2">$400</div>
+            <div class="text-blue-100">You list voucher at 20% off</div>
+          </div>
+          <div class="text-center p-4">
+            <div class="text-4xl font-bold mb-2">$380</div>
+            <div class="text-blue-100">You receive immediately (5% fee)</div>
+          </div>
+          <div class="text-center p-4">
+            <div class="text-4xl font-bold mb-2">$120</div>
+            <div class="text-blue-100">Buyer saves vs. paying later</div>
+          </div>
+        </div>
+        
+        <div class="mt-8 text-center">
+          <p class="text-lg"><strong>Win-Win:</strong> You get $380 now instead of waiting. Buyer saves $120. Everyone's happy.</p>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- For Providers -->
-  <section id="providers" class="py-20 bg-white">
+  <section id="for-providers" class="py-20 bg-white">
     <div class="max-w-6xl mx-auto px-4">
       <div class="grid md:grid-cols-2 gap-12 items-center">
         <div>
-          <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-6">For Service Providers</h2>
-          <p class="text-slate-600 mb-8">Get immediate cash flow for your business. Convert your future labor into present capital today.</p>
+          <span class="text-blue-600 font-semibold text-sm uppercase tracking-wide">For Service Providers</span>
+          <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mt-2 mb-6">Get Cash Flowing Into Your Business</h2>
+          <p class="text-slate-600 text-lg mb-8">You're independent, skilled, and in demand. But cash flow shouldn't hold you back. FutureFavors gives you the flexibility you need.</p>
           
           <div class="space-y-4">
             <div class="flex items-start gap-4">
@@ -194,8 +222,8 @@
                 </svg>
               </div>
               <div>
-                <h4 class="font-semibold text-slate-900">Immediate Payment</h4>
-                <p class="text-sm text-slate-600">Get paid upfront when you create a voucher</p>
+                <h4 class="font-semibold text-slate-900">Get Paid INSTANTLY</h4>
+                <p class="text-sm text-slate-600">No more waiting 30-90 days for invoice payments</p>
               </div>
             </div>
             <div class="flex items-start gap-4">
@@ -205,8 +233,8 @@
                 </svg>
               </div>
               <div>
-                <h4 class="font-semibold text-slate-900">No Employment</h4>
-                <p class="text-sm text-slate-600">You're not employed by us - you keep your independence</p>
+                <h4 class="font-semibold text-slate-900">Keep Your Independence</h4>
+                <p class="text-sm text-slate-600">You're not our employee — work on your own terms</p>
               </div>
             </div>
             <div class="flex items-start gap-4">
@@ -216,8 +244,8 @@
                 </svg>
               </div>
               <div>
-                <h4 class="font-semibold text-slate-900">Secondary Market</h4>
-                <p class="text-sm text-slate-600">If plans change, buyers can trade vouchers (2% fee)</p>
+                <h4 class="font-semibold text-slate-900">Only 5% Fee</h4>
+                <p class="text-sm text-slate-600">Simple, transparent pricing — no hidden costs</p>
               </div>
             </div>
             <div class="flex items-start gap-4">
@@ -227,83 +255,159 @@
                 </svg>
               </div>
               <div>
-                <h4 class="font-semibold text-slate-900">Virginia Based</h4>
-                <p class="text-sm text-slate-600">Built for Virginia providers and consumers</p>
+                <h4 class="font-semibold text-slate-900">No Obligation to Refund</h4>
+                <p class="text-sm text-slate-600">Buyers can trade vouchers on secondary market if plans change</p>
               </div>
             </div>
           </div>
         </div>
         
-        <div class="bg-gradient-to-br from-blue-50 to-purple-50 rounded-2xl p-8">
-          <h3 class="text-xl font-bold text-slate-900 mb-6">Provider Earnings Calculator</h3>
+        <div class="bg-gradient-to-br from-slate-50 to-blue-50 rounded-2xl p-8">
+          <h3 class="text-xl font-bold text-slate-900 mb-6">How Much Could You Earn?</h3>
           
           <div class="space-y-4">
             <div>
               <label class="block text-sm font-medium text-slate-700 mb-2">Your Service Value ($)</label>
-              <input type="range" min="100" max="5000" value="1000" class="w-full" id="calcValue" oninput="updateCalc()">
-              <div class="text-right font-semibold text-blue-600">$<span id="displayValue">1000</span></div>
+              <input type="range" min="50" max="5000" value="300" class="w-full" id="calcValue" oninput="updateCalc()">
+              <div class="text-right font-semibold text-blue-600">$<span id="displayValue">300</span></div>
             </div>
             
             <div>
               <label class="block text-sm font-medium text-slate-700 mb-2">Discount You Offer</label>
-              <input type="range" min="5" max="50" value="20" class="w-full" id="calcDiscount" oninput="updateCalc()">
-              <div class="text-right font-semibold text-purple-600"><span id="displayDiscount">20</span>%</div>
+              <input type="range" min="5" max="40" value="20" class="w-full" id="calcDiscount" oninput="updateCalc()">
+              <div class="text-right font-semibold text-purple-600"><span id="displayDiscount">20</span>% discount</div>
             </div>
             
-            <div class="bg-white rounded-xl p-4 mt-6">
-              <div class="flex justify-between items-center mb-2">
+            <div class="bg-white rounded-xl p-5 mt-6 space-y-3">
+              <div class="flex justify-between">
                 <span class="text-slate-600">Buyer Pays</span>
-                <span class="font-semibold">$<span id="buyerPays">800</span></span>
+                <span class="font-semibold">$<span id="buyerPays">240</span></span>
               </div>
-              <div class="flex justify-between items-center mb-2">
-                <span class="text-slate-600">Platform Fee (5%)</span>
-                <span class="text-red-500">-$<span id="platformFee">40</span></span>
+              <div class="flex justify-between text-red-500">
+                <span>Platform Fee (5%)</span>
+                <span>-$<span id="platformFee">12</span></span>
               </div>
-              <hr class="my-2">
-              <div class="flex justify-between items-center">
-                <span class="font-semibold text-slate-900">You Receive</span>
-                <span class="font-bold text-green-600">$<span id="youReceive">760</span></span>
+              <hr>
+              <div class="flex justify-between">
+                <span class="font-bold text-slate-900">YOU RECEIVE NOW</span>
+                <span class="font-bold text-green-600 text-xl">$<span id="youReceive">228</span></span>
               </div>
             </div>
             
-            <p class="text-xs text-slate-500 text-center">You receive payment immediately when the voucher is purchased!</p>
+            <p class="text-xs text-slate-500 text-center mt-4">That's $228 in your pocket TODAY instead of waiting to do the work</p>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- FAQ -->
-  <section id="faq" class="py-20 bg-slate-50">
-    <div class="max-w-3xl mx-auto px-4">
+  <!-- For Buyers -->
+  <section id="for-buyers" class="py-20 bg-slate-50">
+    <div class="max-w-6xl mx-auto px-4">
       <div class="text-center mb-12">
-        <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Frequently Asked Questions</h2>
+        <span class="text-blue-600 font-semibold text-sm uppercase tracking-wide">For Buyers</span>
+        <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mt-2">Get Services at a Discount</h2>
+        <p class="text-slate-600 text-lg mt-4 max-w-2xl mx-auto">Why pay full price when you can save money AND help a local provider?</p>
       </div>
 
-      <div class="space-y-4">
-        <div class="bg-white rounded-xl p-6">
-          <h3 class="font-semibold text-slate-900 mb-2">What is FutureFavors VA?</h3>
-          <p class="text-slate-600">FutureFavors VA is a platform that allows Virginia service providers to sell pre-paid service vouchers at a discount for immediate cash. Buyers get services at a discount, and vouchers can be traded on a secondary market.</p>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-white rounded-2xl p-8 border border-slate-200">
+          <div class="w-14 h-14 bg-green-100 rounded-2xl flex items-center justify-center mb-6">
+            <svg class="w-7 h-7 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-slate-900 mb-3">Save 15-40%</h3>
+          <p class="text-slate-600">Providers offer discounts to get paid immediately. You get the same service for less money. Everyone wins.</p>
         </div>
-        
-        <div class="bg-white rounded-xl p-6">
-          <h3 class="font-semibold text-slate-900 mb-2">How does the provider get paid?</h3>
-          <p class="text-slate-600">When you create a voucher, you set a discount price. When a buyer purchases it, you receive the payment (minus a 5% platform fee) immediately - no waiting for the service to be rendered.</p>
+
+        <div class="bg-white rounded-2xl p-8 border border-slate-200">
+          <div class="w-14 h-14 bg-blue-100 rounded-2xl flex items-center justify-center mb-6">
+            <svg class="w-7 h-7 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-slate-900 mb-3">Use Anytime</h3>
+          <p class="text-slate-600">Vouchers are valid for up to 365 days. Buy now, use later. Perfect for planning ahead or gift giving.</p>
         </div>
-        
-        <div class="bg-white rounded-xl p-6">
-          <h3 class="font-semibold text-slate-900 mb-2">What if I can't fulfill the service?</h3>
-          <p class="text-slate-600">Vouchers are valid for 365 days. If you can't fulfill the service, buyers can trade them on the secondary market or request a refund through our dispute resolution process.</p>
+
+        <div class="bg-white rounded-2xl p-8 border border-slate-200">
+          <div class="w-14 h-14 bg-purple-100 rounded-2xl flex items-center justify-center mb-6">
+            <svg class="w-7 h-7 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-slate-900 mb-3">Trade If Needed</h3>
+          <p class="text-slate-600">Plans change. Sell your voucher on our secondary market (small 2% fee) instead of losing out.</p>
         </div>
-        
-        <div class="bg-white rounded-xl p-6">
-          <h3 class="font-semibold text-slate-900 mb-2">Is this legal in Virginia?</h3>
-          <p class="text-slate-600">Yes! We operate as a service voucher marketplace, not a financial institution or securities exchange. We comply with Virginia consumer protection laws and use licensed payment processors.</p>
+      </div>
+
+      <!-- Sample Vouchers -->
+      <div class="mt-16">
+        <h3 class="text-2xl font-bold text-slate-900 mb-8 text-center">Available Vouchers</h3>
+        <div class="grid md:grid-cols-3 gap-6" id="marketplaceGrid"></div>
+        <div class="text-center mt-8">
+          <button onclick="scrollToDemo()" class="gradient-bg text-white px-6 py-3 rounded-xl font-medium hover:opacity-90 transition-opacity">
+            View All & Purchase →
+          </button>
         </div>
-        
-        <div class="bg-white rounded-xl p-6">
-          <h3 class="font-semibold text-slate-900 mb-2">What fees do you charge?</h3>
-          <p class="text-slate-600">We charge 5% to providers when a voucher is issued, and 2% on secondary market trades. That's it - no monthly fees, no hidden costs.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section class="py-20 bg-white">
+    <div class="max-w-4xl mx-auto px-4">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Simple, Transparent Pricing</h2>
+        <p class="text-slate-600 text-lg">No monthly fees. No hidden costs. Just straightforward pricing.</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="bg-slate-50 rounded-2xl p-8 border-2 border-blue-200">
+          <h3 class="text-xl font-bold text-slate-900 mb-4">For Providers</h3>
+          <div class="text-4xl font-bold text-blue-600 mb-4">5% <span class="text-lg text-slate-500 font-normal">per voucher</span></div>
+          <ul class="space-y-3">
+            <li class="flex items-center gap-2 text-slate-600">
+              <svg class="w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              Create unlimited vouchers
+            </li>
+            <li class="flex items-center gap-2 text-slate-600">
+              <svg class="w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              Get paid immediately
+            </li>
+            <li class="flex items-center gap-2 text-slate-600">
+              <svg class="w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              No monthly subscription
+            </li>
+            <li class="flex items-center gap-2 text-slate-600">
+              <svg class="w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              Keep 100% of your earnings
+            </li>
+          </ul>
+        </div>
+
+        <div class="bg-slate-50 rounded-2xl p-8 border-2 border-purple-200">
+          <h3 class="text-xl font-bold text-slate-900 mb-4">For Buyers</h3>
+          <div class="text-4xl font-bold text-purple-600 mb-4">2% <span class="text-lg text-slate-500 font-normal">trade fee</span></div>
+          <ul class="space-y-3">
+            <li class="flex items-center gap-2 text-slate-600">
+              <svg class="w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              Save 15-40% on services
+            </li>
+            <li class="flex items-center gap-2 text-slate-600">
+              <svg class="w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              Use voucher anytime (365 days)
+            </li>
+            <li class="flex items-center gap-2 text-slate-600">
+              <svg class="w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              Trade on secondary market
+            </li>
+            <li class="flex items-center gap-2 text-slate-600">
+              <svg class="w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+              Only pay if you resell
+            </li>
+          </ul>
         </div>
       </div>
     </div>
@@ -314,14 +418,87 @@
     <div class="max-w-4xl mx-auto px-4 text-center">
       <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Ready to Try It?</h2>
       <p class="text-blue-100 mb-8 text-lg">Experience how FutureFavors works. Create a wallet, browse vouchers, or list your own services.</p>
-      <button onclick="openApp()" class="bg-white text-blue-600 px-8 py-3 rounded-xl font-semibold text-lg hover:bg-blue-50 transition-colors shadow-lg">
-        Open Demo App
+      <button onclick="scrollToDemo()" class="bg-white text-blue-600 px-8 py-3 rounded-xl font-semibold text-lg hover:bg-blue-50 transition-colors shadow-lg">
+        Open Interactive Demo
       </button>
     </div>
   </section>
 
+  <!-- Demo Section -->
+  <section id="demo" class="py-20 bg-slate-900">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="flex items-center justify-between mb-8">
+        <div>
+          <h2 class="text-3xl font-bold text-white">Interactive Demo</h2>
+          <p class="text-slate-400">Try it out — no real money involved</p>
+        </div>
+        <span class="px-3 py-1 bg-amber-500/20 text-amber-400 text-sm font-medium rounded-full">Test Mode</span>
+      </div>
+
+      <!-- Demo Tabs -->
+      <div class="bg-slate-800 rounded-xl mb-6 p-1 flex gap-1">
+        <button onclick="demoTab('browse')" class="demo-tab flex-1 py-3 px-4 rounded-lg text-sm font-medium transition-colors text-white bg-blue-600" data-tab="browse">Browse Vouchers</button>
+        <button onclick="demoTab('create')" class="demo-tab flex-1 py-3 px-4 rounded-lg text-sm font-medium transition-colors text-slate-400 hover:text-white" data-tab="create">Create Voucher</button>
+        <button onclick="demoTab('my')" class="demo-tab flex-1 py-3 px-4 rounded-lg text-sm font-medium transition-colors text-slate-400 hover:text-white" data-tab="my">My Vouchers</button>
+      </div>
+
+      <!-- Browse Tab -->
+      <div id="demo-browse" class="demo-content">
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4" id="demoVoucherGrid"></div>
+      </div>
+
+      <!-- Create Tab -->
+      <div id="demo-create" class="demo-content hidden">
+        <div class="max-w-xl mx-auto">
+          <div class="bg-slate-800 rounded-xl p-6">
+            <h3 class="text-xl font-bold text-white mb-6">Create New Voucher</h3>
+            <form onsubmit="handleDemoCreate(event)" class="space-y-4">
+              <div>
+                <label class="block text-sm font-medium text-slate-300 mb-1">Service Name</label>
+                <input type="text" id="demoServiceName" class="w-full px-4 py-2 rounded-lg bg-slate-700 border border-slate-600 text-white focus:border-blue-500 focus:outline-none" placeholder="e.g., House Cleaning" required>
+              </div>
+              <div>
+                <label class="block text-sm font-medium text-slate-300 mb-1">Description</label>
+                <textarea id="demoServiceDesc" class="w-full px-4 py-2 rounded-lg bg-slate-700 border border-slate-600 text-white focus:border-blue-500 focus:outline-none min-h-[80px]" placeholder="Describe your service..." required></textarea>
+              </div>
+              <div class="grid grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-sm font-medium text-slate-300 mb-1">Face Value ($)</label>
+                  <input type="number" id="demoFaceValue" class="w-full px-4 py-2 rounded-lg bg-slate-700 border border-slate-600 text-white focus:border-blue-500 focus:outline-none" placeholder="300" required>
+                </div>
+                <div>
+                  <label class="block text-sm font-medium text-slate-300 mb-1">Discount Price ($)</label>
+                  <input type="number" id="demoDiscountPrice" class="w-full px-4 py-2 rounded-lg bg-slate-700 border border-slate-600 text-white focus:border-blue-500 focus:outline-none" placeholder="240" required>
+                </div>
+              </div>
+              <div>
+                <label class="block text-sm font-medium text-slate-300 mb-1">Valid For (Days)</label>
+                <input type="number" id="demoDuration" class="w-full px-4 py-2 rounded-lg bg-slate-700 border border-slate-600 text-white focus:border-blue-500 focus:outline-none" value="90">
+              </div>
+              <button type="submit" class="w-full gradient-bg text-white py-3 rounded-lg font-medium hover:opacity-90 transition-opacity">
+                Create Voucher
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <!-- My Vouchers Tab -->
+      <div id="demo-my" class="demo-content hidden">
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4" id="demoMyVoucherGrid"></div>
+      </div>
+
+      <!-- Wallet Status -->
+      <div class="fixed bottom-6 right-6 flex items-center gap-3 bg-slate-800 rounded-full px-4 py-2 border border-slate-700">
+        <div class="w-2 h-2 bg-green-500 rounded-full"></div>
+        <span class="text-white text-sm" id="walletStatus">Not Connected</span>
+        <button onclick="demoConnectWallet()" class="ml-2 text-blue-400 text-sm hover:text-blue-300" id="connectBtn">Connect</button>
+      </div>
+    </div>
+  </section>
+
   <!-- Footer -->
-  <footer class="bg-slate-900 text-slate-400 py-12">
+  <footer class="bg-slate-900 text-slate-400 py-12 border-t border-slate-800">
     <div class="max-w-6xl mx-auto px-4">
       <div class="flex flex-col md:flex-row justify-between items-center gap-6">
         <div class="flex items-center gap-3">
@@ -334,8 +511,8 @@
         </div>
         
         <div class="flex items-center gap-6 text-sm">
-          <a href="#" class="hover:text-white transition-colors">Terms</a>
-          <a href="#" class="hover:text-white transition-colors">Privacy</a>
+          <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+          <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
           <a href="#" class="hover:text-white transition-colors">Contact</a>
         </div>
         
@@ -343,89 +520,6 @@
       </div>
     </div>
   </footer>
-
-  <!-- Demo Modal -->
-  <div id="demoModal" class="hidden fixed inset-0 bg-slate-900/90 z-50 overflow-y-auto">
-    <div class="min-h-screen">
-      <div class="max-w-6xl mx-auto px-4 py-6">
-        <!-- Demo Header -->
-        <div class="flex items-center justify-between mb-6">
-          <div class="flex items-center gap-3">
-            <div class="w-10 h-10 gradient-bg rounded-xl flex items-center justify-center">
-              <span class="text-white font-bold text-xl">F</span>
-            </div>
-            <span class="text-xl font-bold text-white">FutureFavors VA</span>
-            <span class="px-2 py-0.5 bg-amber-500/20 text-amber-400 text-xs font-medium rounded-full">LIVE DEMO</span>
-          </div>
-          <button onclick="closeApp()" class="text-slate-400 hover:text-white transition-colors">
-            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
-            </svg>
-          </button>
-        </div>
-
-        <!-- Demo Tabs -->
-        <div class="bg-slate-800 rounded-xl mb-6 p-1 flex gap-1">
-          <button onclick="demoTab('browse')" class="demo-tab flex-1 py-3 px-4 rounded-lg text-sm font-medium transition-colors text-white bg-blue-600" data-tab="browse">Browse Vouchers</button>
-          <button onclick="demoTab('create')" class="demo-tab flex-1 py-3 px-4 rounded-lg text-sm font-medium transition-colors text-slate-400 hover:text-white" data-tab="create">Create Voucher</button>
-          <button onclick="demoTab('my')" class="demo-tab flex-1 py-3 px-4 rounded-lg text-sm font-medium transition-colors text-slate-400 hover:text-white" data-tab="my">My Vouchers</button>
-        </div>
-
-        <!-- Browse Tab -->
-        <div id="demo-browse" class="demo-content">
-          <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4" id="demoVoucherGrid"></div>
-        </div>
-
-        <!-- Create Tab -->
-        <div id="demo-create" class="demo-content hidden">
-          <div class="max-w-xl mx-auto">
-            <div class="bg-slate-800 rounded-xl p-6">
-              <h3 class="text-xl font-bold text-white mb-6">Create New Voucher</h3>
-              <form onsubmit="handleDemoCreate(event)" class="space-y-4">
-                <div>
-                  <label class="block text-sm font-medium text-slate-300 mb-1">Service Name</label>
-                  <input type="text" id="demoServiceName" class="w-full px-4 py-2 rounded-lg bg-slate-700 border border-slate-600 text-white focus:border-blue-500 focus:outline-none" placeholder="e.g., House Cleaning" required>
-                </div>
-                <div>
-                  <label class="block text-sm font-medium text-slate-300 mb-1">Description</label>
-                  <textarea id="demoServiceDesc" class="w-full px-4 py-2 rounded-lg bg-slate-700 border border-slate-600 text-white focus:border-blue-500 focus:outline-none min-h-[80px]" placeholder="Describe your service..." required></textarea>
-                </div>
-                <div class="grid grid-cols-2 gap-4">
-                  <div>
-                    <label class="block text-sm font-medium text-slate-300 mb-1">Face Value ($)</label>
-                    <input type="number" id="demoFaceValue" class="w-full px-4 py-2 rounded-lg bg-slate-700 border border-slate-600 text-white focus:border-blue-500 focus:outline-none" placeholder="500" required>
-                  </div>
-                  <div>
-                    <label class="block text-sm font-medium text-slate-300 mb-1">Discount Price ($)</label>
-                    <input type="number" id="demoDiscountPrice" class="w-full px-4 py-2 rounded-lg bg-slate-700 border border-slate-600 text-white focus:border-blue-500 focus:outline-none" placeholder="400" required>
-                  </div>
-                </div>
-                <div>
-                  <label class="block text-sm font-medium text-slate-300 mb-1">Valid For (Days)</label>
-                  <input type="number" id="demoDuration" class="w-full px-4 py-2 rounded-lg bg-slate-700 border border-slate-600 text-white focus:border-blue-500 focus:outline-none" value="90">
-                </div>
-                <button type="submit" class="w-full gradient-bg text-white py-3 rounded-lg font-medium hover:opacity-90 transition-opacity">
-                  Create Voucher
-                </button>
-              </form>
-            </div>
-          </div>
-        </div>
-
-        <!-- My Vouchers Tab -->
-        <div id="demo-my" class="demo-content hidden">
-          <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4" id="demoMyVoucherGrid"></div>
-        </div>
-
-        <!-- Wallet Status -->
-        <div class="fixed bottom-6 right-6 flex items-center gap-3 bg-slate-800 rounded-full px-4 py-2">
-          <div class="w-2 h-2 bg-green-500 rounded-full"></div>
-          <span class="text-white text-sm" id="walletStatus">Not Connected</span>
-          <button onclick="demoConnectWallet()" class="ml-2 text-blue-400 text-sm hover:text-blue-300" id="connectBtn">Connect</button>
-        </div>
-      </div>
-    </div>
-  </div>
 
   <!-- Toast -->
   <div id="toast" class="hidden fixed bottom-20 right-6 bg-green-600 text-white px-6 py-3 rounded-lg shadow-lg z-50">
@@ -445,7 +539,6 @@
 
     let myVouchers = [];
     let walletConnected = false;
-    let walletName = null;
 
     // Initialize
     renderMarketplace();
@@ -465,9 +558,10 @@
       const bgClass = isDemo ? 'bg-slate-800' : 'bg-white';
       const textClass = isDemo ? 'text-white' : '';
       const subTextClass = isDemo ? 'text-slate-400' : 'text-slate-500';
+      const borderClass = isDemo ? 'border-slate-700' : 'border-slate-100';
       
       return `
-        <div class="${bgClass} rounded-xl p-5 card-hover border ${isDemo ? 'border-slate-700' : 'border-slate-100'}">
+        <div class="${bgClass} rounded-xl p-5 card-hover border ${borderClass}">
           <div class="flex justify-between items-start mb-3">
             <h4 class="font-semibold ${textClass}">${v.serviceName}</h4>
             <span class="px-2 py-0.5 bg-green-500/20 text-green-400 text-xs font-medium rounded-full">Active</span>
@@ -482,7 +576,7 @@
             <span>${v.provider}</span>
             <span>${v.expiresAt}</span>
           </div>
-          <button onclick="demoPurchase(${v.id})" class="w-full ${isDemo ? 'bg-blue-600 hover:bg-blue-700' : 'bg-blue-600 hover:bg-blue-700'} text-white py-2 rounded-lg text-sm font-medium transition-colors ${!walletConnected ? 'opacity-50' : ''}" ${!walletConnected ? 'disabled' : ''}>
+          <button onclick="demoPurchase(${v.id})" class="w-full bg-blue-600 hover:bg-blue-700 text-white py-2 rounded-lg text-sm font-medium transition-colors ${!walletConnected ? 'opacity-50' : ''}" ${!walletConnected ? 'disabled' : ''}>
             ${walletConnected ? 'Purchase' : 'Connect Wallet First'}
           </button>
         </div>
@@ -522,15 +616,8 @@
     }
 
     // Demo Functions
-    function openApp() {
-      document.getElementById('demoModal').classList.remove('hidden');
-      renderDemoVouchers();
-      document.body.style.overflow = 'hidden';
-    }
-
-    function closeApp() {
-      document.getElementById('demoModal').classList.add('hidden');
-      document.body.style.overflow = '';
+    function scrollToDemo() {
+      document.getElementById('demo').scrollIntoView({ behavior: 'smooth' });
     }
 
     function demoTab(tab) {
@@ -550,13 +637,11 @@
     function demoConnectWallet() {
       if (walletConnected) {
         walletConnected = false;
-        walletName = null;
         document.getElementById('walletStatus').textContent = 'Not Connected';
         document.getElementById('connectBtn').textContent = 'Connect';
         showToast('Wallet disconnected');
       } else {
         walletConnected = true;
-        walletName = 'MetaMask';
         document.getElementById('walletStatus').textContent = '0x7a23...3f2d (Demo)';
         document.getElementById('connectBtn').textContent = 'Disconnect';
         showToast('Connected to MetaMask!');
@@ -630,11 +715,6 @@
       toast.classList.remove('hidden');
       setTimeout(() => toast.classList.add('hidden'), 3000);
     }
-
-    // Close modal on escape
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') closeApp();
-    });
   </script>
 </body>
 </html>
